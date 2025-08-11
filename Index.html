@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammed Dastigeer Khan - Resume</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        .header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #007bff;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #007bff;
+            opacity: 0;
+            animation: fadeIn 1s ease-in forwards;
+        }
+        .header p {
+            margin: 5px 0;
+            font-size: 1.1em;
+            color: #555;
+            opacity: 0;
+            animation: fadeIn 1s ease-in 0.3s forwards;
+        }
+        .section {
+            margin: 20px 0;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .section h2 {
+            font-size: 1.8em;
+            color: #007bff;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        .section ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .section ul li {
+            margin: 10px 0;
+            font-size: 1em;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .section ul li:hover {
+            transform: translateX(10px);
+            background-color: #f0f8ff;
+            padding-left: 5px;
+        }
+        .section ul li strong {
+            color: #333;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .experience, .projects {
+            margin-bottom: 20px;
+        }
+        .experience h3, .projects h3 {
+            font-size: 1.4em;
+            color: #333;
+            margin: 10px 0 5px;
+        }
+        .experience p, .projects p {
+            margin: 5px 0;
+            font-size: 1em;
+            color: #555;
+        }
+        .experience ul, .projects ul {
+            margin-top: 5px;
+        }
+        #back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        #back-to-top:hover {
+            transform: scale(1.1);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            .header h1 {
+                font-size: 2em;
+            }
+            .section h2 {
+                font-size: 1.5em;
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Muhammed Dastigeer Khan</h1>
+            <p>Full Stack Developer</p>
+            <p>Mdastii786@gmail.com | +27 65 242 5870 | Brakpan, South Africa | Code 10 (C1)</p>
+        </div>
+
+        <div class="section" id="profile">
+            <h2>Profile</h2>
+            <p>Dynamic and results-driven professional with a strong foundation in customer service, team leadership, and logistics, complemented by a recent qualification in full stack web development. Over several years in call center and client-facing roles, I’ve honed exceptional communication, problem-solving, and team coordination skills. My academic background in seafreight adds depth to my operational thinking, while my full stack certification equips me to build scalable digital solutions. Eager to leverage my diverse expertise to contribute to tech-forward projects that enhance user experience, streamline business processes, and create meaningful impact—particularly within emerging markets and community-focused platforms.</p>
+        </div>
+
+        <div class="section" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div>
+                    <h3>Technical & Development</h3>
+                    <ul>
+                        <li>Full Stack Web Development</li>
+                        <li>HTML & App Building (SDLC)</li>
+                        <li>Backend Development (APIs)</li>
+                        <li>API Integration & Data Processing</li>
+                        <li>Data Management & Analysis</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Collaboration & Strategy</h3>
+                    <ul>
+                        <li>GitHub & Team Collaboration</li>
+                        <li>App Strategies</li>
+                        <li>Business Development</li>
+                        <li>Marketing Your App Business</li>
+                        <li>AI in Development</li>
+                        <li>Business Funding Strategies</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Administrative & Coordination</h3>
+                    <ul>
+                        <li>Order Processing & Tracking</li>
+                        <li>Inventory Coordination</li>
+                        <li>Data Entry & Record Keeping</li>
+                        <li>Scheduling Deliveries & Logistics</li>
+                        <li>Communication</li>
+                        <li>Documentation Handling</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Technical & System Proficiency</h3>
+                    <ul>
+                        <li>CRM & ERP System Usage</li>
+                        <li>Microsoft Office Suite</li>
+                        <li>Barcode Scanning & Tracking</li>
+                        <li>E-mail and Live Chat Support</li>
+                        <li>Basic Troubleshooting</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Design & UX/UI</h3>
+                    <ul>
+                        <li>Principles of UX Design</li>
+                        <li>Basic Layouts & Transitions</li>
+                        <li>User-Centric App Development</li>
+                        <li>Design Thinking</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Customer Service & Communication</h3>
+                    <ul>
+                        <li>Professional Phone Etiquette</li>
+                        <li>Effective Communication</li>
+                        <li>Conflict Resolution</li>
+                        <li>Active Listening & Empathy</li>
+                        <li>Customer Query Follow-up</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Warehouse & Distribution</h3>
+                    <ul>
+                        <li>Supply Chain Workflow</li>
+                        <li>Warehousing Terminology</li>
+                        <li>Shipment Preparation</li>
+                        <li>Stock Movement Monitoring</li>
+                        <li>Liaison Between Teams</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Team & Interpersonal</h3>
+                    <ul>
+                        <li>Teamwork Across Departments</li>
+                        <li>Time Management</li>
+                        <li>Adaptability</li>
+                        <li>Professional Attitude</li>
+                        <li>Problem-Solving Mindset</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="experience">
+            <h2>Professional Experience</h2>
+            <div class="experience">
+                <h3>Customer Service Liaison</h3>
+                <p>ConvergEX Distribution Management, Pomona, Kempton Park | 2023 – Present</p>
+                <ul>
+                    <li>Managed track-and-trace systems, providing real-time updates and proactive communication to customers.</li>
+                    <li>Delivered customized quotes for single and bulk orders, balancing speed, accuracy, and client-specific needs.</li>
+                    <li>Oversaw bulk dispatch logistics, optimizing packaging, routing, and delivery schedules for high-volume shipments.</li>
+                    <li>Maintained detailed records of dispatches, customer interactions, and service feedback to improve operational efficiency.</li>
+                </ul>
+            </div>
+            <div class="experience">
+                <h3>Warehouse Clerk</h3>
+                <p>ConvergEX Distribution Management, Pomona, Kempton Park | 2021 – 2023</p>
+                <ul>
+                    <li>Prepared and packaged bulk and individual dispatches, ensuring items were secure, labelled, and ready for shipment.</li>
+                    <li>Coordinated with customer service and logistics teams to fulfil track-and-trace requirements, updating systems with real-time dispatch data.</li>
+                    <li>Assisted in generating quotes for bulk orders, verifying stock levels and dispatch feasibility.</li>
+                    <li>Maintained warehouse organization, ensuring efficient space usage and quick access to high-demand items.</li>
+                    <li>Conducted quality checks on incoming and outgoing equipment to ensure functionality and compliance with standards.</li>
+                </ul>
+            </div>
+            <div class="experience">
+                <h3>Front Desk Receptionist</h3>
+                <p>ConvergEX Distribution Management, Bedfordview, Germiston | 2019 – 2021</p>
+                <ul>
+                    <li>Welcomed visitors and managed incoming calls, providing professional and courteous front-desk service.</li>
+                    <li>Scheduled appointments and coordinated with internal departments to ensure smooth daily operations.</li>
+                    <li>Processed client orders and service requests, maintaining accurate records and tracking dispatches.</li>
+                    <li>Prepared and issued quotes for products and services, following up to ensure client satisfaction.</li>
+                    <li>Maintained organized documentation, including delivery logs, service reports, and client correspondence.</li>
+                    <li>Assisted with basic troubleshooting and directed inquiries to appropriate personnel.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section" id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+                <h3>E-Hailing App</h3>
+                <p>Tech Stack: Node.js, Express.js, MongoDB, HTML/CSS, JavaScript | 2025</p>
+                <ul>
+                    <li>Identified local needs for a culturally relevant e-hailing solution, including prayer time awareness and flexible payment options.</li>
+                    <li>Researched user behavior and regional transport challenges to inform feature design.</li>
+                    <li>Defined core functionality: booking, driver-passenger matching, real-time tracking, and localized scheduling.</li>
+                </ul>
+            </div>
+            <div class="projects">
+                <h3>Spiritual Compilation Website</h3>
+                <p>Tech Stack: GitHub Pages, HTML/CSS, JavaScript, Open Graph | 2025</p>
+                <ul>
+                    <li>Multilingual formatting with transliteration and translation.</li>
+                    <li>Elegant responsive layout for mobile and desktop.</li>
+                    <li>Social media preview optimization using Open Graph tags.</li>
+                    <li>Impact: Tripled engagement post-launch, praised for clarity, cultural sensitivity, and aesthetic presentation.</li>
+                </ul>
+            </div>
+            <div class="projects">
+                <h3>Pine City Zoo</h3>
+                <p>Tech Stack: HTML/CSS, JavaScript | 2025</p>
+                <ul>
+                    <li>Mastered HTML, CSS, and JavaScript to build fully interactive websites with dynamic user interfaces.</li>
+                    <li>Engineered responsive layouts and seamless navigation, ensuring every click triggers meaningful interaction.</li>
+                    <li>Implemented DOM manipulation, event handling, and animation techniques to enhance user engagement and functionality.</li>
+                    <li>Developed modular, scalable codebases with clean structure and cross-browser compatibility.</li>
+                </ul>
+            </div>
+            <div class="projects">
+                <h3>Additional Highlights</h3>
+                <ul>
+                    <li>Set up and configured MongoDB server for scalable backend operations.</li>
+                    <li>Debugged and refined obfuscated JavaScript for performance optimization.</li>
+                    <li>Implemented Open Graph properties to enhance social media previews.</li>
+                    <li>Translated and formatted spiritual texts with semantic clarity and elegance.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div id="back-to-top">↑</div>
+
+    <script>
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        const sections = document.querySelectorAll('.section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+        const backToTopButton = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopButton.style.display = 'block';
+                backToTopButton.style.opacity = '1';
+            } else {
+                backToTopButton.style.opacity = '0';
+                setTimeout(() => {
+                    backToTopButton.style.display = 'none';
+                }, 300);
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
